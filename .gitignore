@@ -8,13 +8,14 @@ __pycache__/
 /bibliografia/*
 !/bibliografia/.gitkeep
 escaneos-corporales/
+privado/
 /exportaciones/*
 !/exportaciones/.gitkeep
 
-*.smis
-*.smms
-*.vit
-*.vst
+*.[sS][mM][iI][sS]
+*.[sS][mM][mM][sS]
+*.[vV][iI][tT]
+*.[vV][sS][tT]
 !/muestras/seamly/measurements/individual/male_shirt.smis
 
 *.lock

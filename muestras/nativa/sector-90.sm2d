@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<pattern>
+  <version>0.7.6</version>
+  <unit>cm</unit>
+  <description>Sector de 90 grados con dimensiones ficticias de ensayo.</description>
+  <measurements />
+  <variables>
+    <variable name="#Radio" formula="6.0" description="Radio geométrico ficticio en cm." />
+    <variable name="#Margen" formula="0.7" description="Margen de costura ficticio en cm." />
+  </variables>
+  <draftBlock name="Sector didáctico">
+    <calculation>
+      <point id="1" name="O" type="single" x="2" y="12" mx="0.2" my="0.2" />
+      <point id="2" name="N" type="endLine" basePoint="1" angle="90" length="#Radio" lineType="solidLine" lineColor="black" mx="0.2" my="0.2" />
+      <point id="3" name="E" type="endLine" basePoint="1" angle="0" length="#Radio" lineType="solidLine" lineColor="black" mx="0.2" my="0.2" />
+      <arc id="4" type="simple" center="1" radius="#Radio" angle1="0" angle2="90" penStyle="solidLine" color="black" />
+    </calculation>
+    <modeling>
+      <point id="5" idObject="1" type="modeling" inUse="true" mx="0.2" my="0.2" />
+      <point id="6" idObject="2" type="modeling" inUse="true" mx="0.2" my="0.2" />
+      <point id="8" idObject="3" type="modeling" inUse="true" mx="0.2" my="0.2" />
+      <arc id="7" idObject="4" type="modeling" inUse="true" />
+    </modeling>
+    <pieces>
+      <piece id="9" version="2" name="Sector90" closed="1" mx="0" my="0" seamAllowance="true" width="#Margen" inLayout="true">
+        <nodes>
+          <node idObject="5" type="NodePoint" />
+          <node idObject="6" type="NodePoint" />
+          <node idObject="7" type="NodeArc" reverse="1" />
+          <node idObject="8" type="NodePoint" />
+        </nodes>
+      </piece>
+    </pieces>
+    <groups />
+    <images />
+  </draftBlock>
+</pattern>
